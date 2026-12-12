@@ -49,6 +49,7 @@ ethos         = "reliable harnesses, tight context, zero magic"
 ### `$ ls ~/links`
 
 - **GitHub** — [`github.com/harrychan52`](https://github.com/harrychan52)
+- **Lab** — [`github.com/lazywolf-labs`](https://github.com/lazywolf-labs)
 - **Open-Source PRs** — [`stablyai/orca · author:harrychan52`](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aharrychan52)
 <!-- Uncomment to add your blog or contact links:
 - **Blog** — [`your-blog.dev`](https://your-blog.dev)
