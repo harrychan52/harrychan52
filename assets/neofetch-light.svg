@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="316" viewBox="0 0 840 316" role="img" aria-label="lazywolf@github terminal profile">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="336" viewBox="0 0 860 336" role="img" aria-label="lazywolf@github terminal profile">
   <title>lazywolf@github:~$ neofetch --profile</title>
   <defs>
     <style>
@@ -10,8 +10,7 @@
       .prompt { font-size: 13px; fill: #1a7f37; font-weight: 700; }
       .cmd { font-size: 13px; fill: #1f2328; font-weight: 500; }
       .flag { font-size: 13px; fill: #0969da; }
-      .wolf { font-size: 12.5px; fill: #1a7f37; font-weight: 600; }
-      .eye { fill: #0969da; font-weight: 700; }
+      .jerry { font-size: 6.3px; font-weight: 700; }
       .user { font-size: 14px; fill: #1a7f37; font-weight: 700; }
       .at { font-size: 14px; fill: #6e7781; font-weight: 400; }
       .host { font-size: 14px; fill: #0969da; font-weight: 700; }
@@ -30,88 +29,110 @@
       }
     </style>
     <clipPath id="window-clip">
-      <rect x="1" y="1" width="838" height="314" rx="10" />
+      <rect x="1" y="1" width="858" height="334" rx="10" />
     </clipPath>
   </defs>
 
   <!-- Window Frame -->
   <g clip-path="url(#window-clip)">
-    <rect x="1" y="1" width="838" height="314" fill="#ffffff" />
-    <rect x="1" y="1" width="838" height="34" fill="#f6f8fa" />
-    <line x1="1" y1="35" x2="839" y2="35" stroke="#d0d7de" stroke-width="1" />
+    <rect x="1" y="1" width="858" height="334" fill="#ffffff" />
+    <rect x="1" y="1" width="858" height="34" fill="#f6f8fa" />
+    <line x1="1" y1="35" x2="859" y2="35" stroke="#d0d7de" stroke-width="1" />
   </g>
-  <rect x="1" y="1" width="838" height="314" rx="10" fill="none" stroke="#d0d7de" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="334" rx="10" fill="none" stroke="#d0d7de" stroke-width="1" />
 
   <!-- Titlebar Controls & Label -->
   <circle cx="20" cy="18" r="5" fill="#ff5f56" opacity="0.88" />
   <circle cx="37" cy="18" r="5" fill="#ffbd2e" opacity="0.88" />
   <circle cx="54" cy="18" r="5" fill="#27c93f" opacity="0.88" />
-  <text x="420" y="22" text-anchor="middle" class="mono title">lazywolf@github: ~ — zsh</text>
-  <text x="818" y="22" text-anchor="end" class="mono meta">pts/0</text>
+  <text x="430" y="22" text-anchor="middle" class="mono title">lazywolf@github: ~ — zsh</text>
+  <text x="838" y="22" text-anchor="end" class="mono meta">pts/0</text>
 
   <!-- Command Prompt -->
-  <text x="24" y="62" class="mono prompt">❯</text>
-  <text x="42" y="62" class="mono cmd">neofetch <tspan class="flag">--profile</tspan></text>
+  <text x="24" y="60" class="mono prompt">❯</text>
+  <text x="42" y="60" class="mono cmd">neofetch <tspan class="flag">--profile</tspan></text>
 
-  <!-- Left Column: Geometric ASCII Wolf -->
-  <g transform="translate(32, 92)" class="mono wolf">
-    <text y="0" xml:space="preserve">    /\            /\    </text>
-    <text y="15" xml:space="preserve">   /  \          /  \   </text>
-    <text y="30" xml:space="preserve">  / /\ \________/ /\ \  </text>
-    <text y="45" xml:space="preserve"> / /  \          /  \ \ </text>
-    <text y="60" xml:space="preserve">| |                  | |</text>
-    <text y="75" xml:space="preserve">| |   <tspan class="eye">\_\</tspan>      <tspan class="eye">/_/</tspan>   | |</text>
-    <text y="90" xml:space="preserve"> \ \                / / </text>
-    <text y="105" xml:space="preserve"> /_ \     \  /     / _\ </text>
-    <text y="120" xml:space="preserve">   \ \     \/     / /   </text>
-    <text y="135" xml:space="preserve">    \ \    ||    / /    </text>
-    <text y="150" xml:space="preserve">     \ \___/\___/ /     </text>
-    <text y="165" xml:space="preserve">      \____\/____/      </text>
+  <!-- Left Column: High-Detail True-Color Jerry ASCII Art -->
+  <g transform="translate(26, 82)" class="mono jerry">
+    <text y="0.0" xml:space="preserve">                                     <tspan fill="#201000">:##</tspan><tspan fill="#301000">##</tspan><tspan fill="#603020">@</tspan><tspan fill="#703020">@</tspan><tspan fill="#503010">@</tspan><tspan fill="#504020">:</tspan></text>
+    <text y="6.4" xml:space="preserve">    <tspan fill="#201000">:#</tspan><tspan fill="#200000">#</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#504020">:</tspan>                         <tspan fill="#201000">##</tspan><tspan fill="#401000">#</tspan><tspan fill="#802010">@</tspan><tspan fill="#a03020">%</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c04040">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#a04030">%</tspan><tspan fill="#804020">%</tspan><tspan fill="#603020">@</tspan><tspan fill="#705050">%</tspan><tspan fill="#a08080">.</tspan></text>
+    <text y="12.8" xml:space="preserve">  <tspan fill="#503020">@</tspan><tspan fill="#603010">@</tspan><tspan fill="#703010">@</tspan><tspan fill="#803010">@@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#301000">#@</tspan><tspan fill="#503010">@</tspan>                     <tspan fill="#202000">:</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#702000">@</tspan><tspan fill="#a03020">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05040">WW</tspan><tspan fill="#d04040">%</tspan><tspan fill="#d05030">W</tspan><tspan fill="#c05030">W</tspan><tspan fill="#b05030">%</tspan><tspan fill="#803020">%</tspan><tspan fill="#703020">@</tspan><tspan fill="#806060">%</tspan></text>
+    <text y="19.2" xml:space="preserve"> <tspan fill="#604020">@</tspan><tspan fill="#704020">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">%</tspan><tspan fill="#d05040">W</tspan><tspan fill="#c04030">%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#902000">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#301000">##</tspan><tspan fill="#503000">@</tspan><tspan fill="#705030">%</tspan>          <tspan fill="#706040">.</tspan><tspan fill="#807050">.</tspan>     <tspan fill="#302000">@</tspan><tspan fill="#301000">##</tspan><tspan fill="#702000">@</tspan><tspan fill="#a04020">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d05040">WWW</tspan><tspan fill="#d04040">%</tspan><tspan fill="#d05030">%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#903020">%</tspan><tspan fill="#804030">%</tspan><tspan fill="#907070">W</tspan></text>
+    <text y="25.6" xml:space="preserve"><tspan fill="#403000">@</tspan><tspan fill="#703010">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#d05030">W</tspan><tspan fill="#d04040">W</tspan><tspan fill="#d04030">%</tspan><tspan fill="#c04030">%%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#902010">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">##</tspan><tspan fill="#301000">#</tspan><tspan fill="#604030">@</tspan><tspan fill="#706050">.</tspan> <tspan fill="#201000">:##</tspan><tspan fill="#301000">@@@@</tspan><tspan fill="#602000">@</tspan><tspan fill="#603010">@</tspan><tspan fill="#503000">@</tspan><tspan fill="#301000">@#</tspan><tspan fill="#201000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#300000">##</tspan><tspan fill="#501000">@</tspan><tspan fill="#a03020">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04040">%</tspan><tspan fill="#d05040">WW</tspan><tspan fill="#d05030">W%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#d05030">%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#c04020">%</tspan><tspan fill="#903020">%</tspan><tspan fill="#905050">%</tspan><tspan fill="#a08080">.</tspan></text>
+    <text y="32.0" xml:space="preserve"><tspan fill="#503010">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">%</tspan><tspan fill="#d04030">%%%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#c04020">%</tspan><tspan fill="#a03010">%</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#301000">#####</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@@@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@@</tspan><tspan fill="#300000">###</tspan><tspan fill="#702010">@</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c04040">%</tspan><tspan fill="#d04040">%</tspan><tspan fill="#d05040">W</tspan><tspan fill="#c04030">%%%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">%%W</tspan><tspan fill="#c05030">%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#804030">%</tspan><tspan fill="#906060">W</tspan></text>
+    <text y="38.4" xml:space="preserve"><tspan fill="#603010">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04040">%%</tspan><tspan fill="#d04030">%%%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#c04030">%%%</tspan><tspan fill="#a03020">%</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">@@#</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">#@</tspan><tspan fill="#802000">@@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@#</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">#</tspan><tspan fill="#501000">@@</tspan><tspan fill="#401000">#</tspan><tspan fill="#400000">#</tspan><tspan fill="#902010">@</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#b03020">%</tspan><tspan fill="#a03010">%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#c04030">%%</tspan><tspan fill="#d05030">WW</tspan><tspan fill="#c05030">W</tspan><tspan fill="#a04030">%</tspan><tspan fill="#803020">%</tspan><tspan fill="#806050">%</tspan></text>
+    <text y="44.8" xml:space="preserve"><tspan fill="#603010">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#d04040">%</tspan><tspan fill="#d04030">%%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#b03020">%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#c04030">%%%</tspan><tspan fill="#903000">@</tspan><tspan fill="#401000">##@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#400000">###</tspan><tspan fill="#401000">##@</tspan><tspan fill="#702000">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#602000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#401000">#</tspan><tspan fill="#501000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">##</tspan><tspan fill="#802010">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#903020">%</tspan><tspan fill="#802010">@</tspan><tspan fill="#902010">@</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">WWW</tspan><tspan fill="#b04030">%</tspan><tspan fill="#803020">%</tspan><tspan fill="#805050">%</tspan></text>
+    <text y="51.2" xml:space="preserve"><tspan fill="#503000">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#d04040">%%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#b04030">%</tspan><tspan fill="#902000">@</tspan><tspan fill="#902010">@</tspan><tspan fill="#b04030">%%</tspan><tspan fill="#903010">@</tspan><tspan fill="#501000">#</tspan><tspan fill="#401000">#@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#501000">@@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#dce3ea">OOO</tspan><tspan fill="#401000">@@</tspan><tspan fill="#602010">@</tspan><tspan fill="#dce3ea">OO</tspan><tspan fill="#602020">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@#</tspan><tspan fill="#300000">##</tspan><tspan fill="#400000">#</tspan><tspan fill="#501000">@</tspan><tspan fill="#a03030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">%WWW</tspan><tspan fill="#c05030">%</tspan><tspan fill="#a04030">%</tspan><tspan fill="#804030">%</tspan><tspan fill="#906060">%</tspan></text>
+    <text y="57.6" xml:space="preserve"><tspan fill="#503000">@</tspan><tspan fill="#803010">@</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%%%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#a03010">%</tspan><tspan fill="#400000">#</tspan><tspan fill="#701000">@</tspan><tspan fill="#802010">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#400000">#</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@@@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#502050">@</tspan><tspan fill="#dce3ea">OO</tspan><tspan fill="#301010">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#201010">#</tspan><tspan fill="#503040">@</tspan><tspan fill="#503030">@</tspan><tspan fill="#401010">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@@</tspan><tspan fill="#702000">@@</tspan><tspan fill="#400000">#</tspan><tspan fill="#401000">@</tspan><tspan fill="#903020">%</tspan><tspan fill="#b04030">%</tspan><tspan fill="#c05040">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#d05030">WWW</tspan><tspan fill="#c05030">%</tspan><tspan fill="#b04030">%</tspan><tspan fill="#904030">%</tspan><tspan fill="#805050">%</tspan><tspan fill="#a08090">W</tspan></text>
+    <text y="64.0" xml:space="preserve"><tspan fill="#503000">:</tspan><tspan fill="#603010">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#d04030">%%%%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#a03020">%</tspan><tspan fill="#903020">@</tspan><tspan fill="#501000">@</tspan><tspan fill="#400000">##</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@@</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#0d1117">@@</tspan><tspan fill="#201010">#</tspan><tspan fill="#201000">##</tspan><tspan fill="#0d1117">@@@</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@@@@</tspan><tspan fill="#401000">#</tspan><tspan fill="#701000">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#b05040">%</tspan><tspan fill="#c05040">%</tspan><tspan fill="#d05030">%WW</tspan><tspan fill="#c05030">%</tspan><tspan fill="#a04030">%</tspan><tspan fill="#804020">%</tspan><tspan fill="#805040">%</tspan><tspan fill="#a08080">W</tspan></text>
+    <text y="70.4" xml:space="preserve"> <tspan fill="#604010">@</tspan><tspan fill="#703020">@</tspan><tspan fill="#a04030">%</tspan><tspan fill="#c04040">%</tspan><tspan fill="#c04030">%%%</tspan><tspan fill="#c04040">%</tspan><tspan fill="#c05040">%%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">#@</tspan><tspan fill="#702000">@@@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#200000">##</tspan><tspan fill="#0d1117">@</tspan><tspan fill="#201010">#</tspan><tspan fill="#201000">#</tspan><tspan fill="#200000">##</tspan><tspan fill="#0d1117">@</tspan><tspan fill="#200000">##</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">#@@#</tspan><tspan fill="#400000">##</tspan><tspan fill="#903020">%</tspan><tspan fill="#b04040">%</tspan><tspan fill="#c04040">%</tspan><tspan fill="#d04030">W%</tspan><tspan fill="#b04030">%</tspan><tspan fill="#904020">%</tspan><tspan fill="#603020">@</tspan><tspan fill="#604030">%</tspan></text>
+    <text y="76.8" xml:space="preserve">  <tspan fill="#705030">%</tspan><tspan fill="#704030">%</tspan><tspan fill="#904030">%</tspan><tspan fill="#b05030">%</tspan><tspan fill="#c05030">%%</tspan><tspan fill="#d04030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#702000">@</tspan><tspan fill="#300000">#</tspan><tspan fill="#401000">##</tspan><tspan fill="#501000">@@</tspan><tspan fill="#401000">@##</tspan><tspan fill="#300000">#</tspan><tspan fill="#100000">##</tspan><tspan fill="#502020">@</tspan><tspan fill="#905050">%</tspan><tspan fill="#804030">%</tspan><tspan fill="#803030">%</tspan><tspan fill="#905050">%</tspan><tspan fill="#905040">%</tspan><tspan fill="#401000">@</tspan><tspan fill="#200000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#401000">#@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#300000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#703010">@</tspan><tspan fill="#804020">%</tspan><tspan fill="#904030">%%</tspan><tspan fill="#904020">%</tspan><tspan fill="#703020">@</tspan><tspan fill="#603020">@</tspan></text>
+    <text y="83.2" xml:space="preserve">   <tspan fill="#705040">.</tspan><tspan fill="#604020">@</tspan><tspan fill="#704020">%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#b05030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#c04030">%</tspan><tspan fill="#c05030">%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#401000">@</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">@</tspan><tspan fill="#802000">@@@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#300000">#</tspan><tspan fill="#200000">##</tspan><tspan fill="#703030">@</tspan><tspan fill="#a06060">W</tspan><tspan fill="#c07070">W</tspan><tspan fill="#d08070">**</tspan><tspan fill="#c07060">W</tspan><tspan fill="#804020">%</tspan><tspan fill="#300000">##</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">##</tspan><tspan fill="#300000">#</tspan><tspan fill="#301010">@</tspan><tspan fill="#604040">%</tspan><tspan fill="#504020">:</tspan>  <tspan fill="#604030">:</tspan></text>
+    <text y="89.6" xml:space="preserve">     <tspan fill="#604010">:</tspan><tspan fill="#704010">@</tspan><tspan fill="#804010">%</tspan><tspan fill="#804020">%</tspan><tspan fill="#904030">%</tspan><tspan fill="#804030">%</tspan><tspan fill="#703020">@</tspan><tspan fill="#704030">%</tspan><tspan fill="#503020">:</tspan><tspan fill="#301000">@#</tspan><tspan fill="#401000">@#</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#400000">#</tspan><tspan fill="#300000">###</tspan><tspan fill="#804030">%</tspan><tspan fill="#b07060">W</tspan><tspan fill="#c06060">WW</tspan><tspan fill="#d08060">W</tspan><tspan fill="#c08060">W</tspan><tspan fill="#a05030">%</tspan><tspan fill="#401000">@</tspan><tspan fill="#300000">#</tspan><tspan fill="#301000">###@</tspan><tspan fill="#504030">:</tspan></text>
+    <text y="96.0" xml:space="preserve">                <tspan fill="#503000">@</tspan><tspan fill="#401000">@@@@@@#@</tspan><tspan fill="#905030">%</tspan><tspan fill="#905040">%%</tspan><tspan fill="#a06050">W</tspan><tspan fill="#a06040">W</tspan><tspan fill="#804010">%</tspan><tspan fill="#401000">@@</tspan><tspan fill="#301000">@</tspan><tspan fill="#503000">@:</tspan></text>
+    <text y="102.4" xml:space="preserve">                <tspan fill="#807040">.</tspan><tspan fill="#705020">%</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">#####@</tspan><tspan fill="#602010">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#300000">##</tspan><tspan fill="#301000">#</tspan><tspan fill="#604020">@</tspan><tspan fill="#706040">.</tspan></text>
+    <text y="108.8" xml:space="preserve">                <tspan fill="#503000">:</tspan><tspan fill="#301000">@</tspan><tspan fill="#602000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@###@##</tspan><tspan fill="#400000">#</tspan><tspan fill="#401000">###@</tspan><tspan fill="#301000">##@</tspan><tspan fill="#202000">:</tspan></text>
+    <text y="115.2" xml:space="preserve">                <tspan fill="#302000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#300000">##</tspan><tspan fill="#401000">#</tspan><tspan fill="#802000">@</tspan><tspan fill="#903010">%</tspan><tspan fill="#903000">@@</tspan><tspan fill="#904010">%</tspan><tspan fill="#803010">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">###</tspan><tspan fill="#401000">#@</tspan><tspan fill="#301000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#806050">%</tspan></text>
+    <text y="121.6" xml:space="preserve">              <tspan fill="#403000">:</tspan><tspan fill="#302000">@</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">###</tspan><tspan fill="#400000">##</tspan><tspan fill="#702000">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#b05020">%%</tspan><tspan fill="#a05010">%</tspan><tspan fill="#703000">@</tspan><tspan fill="#401000">##@@##@</tspan><tspan fill="#301000">#</tspan><tspan fill="#604020">@</tspan><tspan fill="#807050">.</tspan></text>
+    <text y="128.0" xml:space="preserve">              <tspan fill="#202000">#</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">#@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@@</tspan><tspan fill="#401000">#@</tspan><tspan fill="#904020">%</tspan><tspan fill="#a05020">%</tspan><tspan fill="#702000">@</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@@@@@</tspan><tspan fill="#401000">#</tspan><tspan fill="#301000">@</tspan><tspan fill="#605040">%</tspan></text>
+    <text y="134.4" xml:space="preserve">             <tspan fill="#403010">:</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@@@@@@@@#</tspan><tspan fill="#400000">#</tspan><tspan fill="#702000">@</tspan><tspan fill="#904020">%</tspan><tspan fill="#803000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#300000">###</tspan><tspan fill="#401000">#@@</tspan><tspan fill="#301000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#706050">%</tspan></text>
+    <text y="140.8" xml:space="preserve">             <tspan fill="#504020">@</tspan><tspan fill="#301000">#@##</tspan><tspan fill="#300000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#300000">####</tspan><tspan fill="#400000">#</tspan><tspan fill="#903010">@</tspan><tspan fill="#b05030">%W%</tspan><tspan fill="#803010">%</tspan><tspan fill="#401000">#</tspan><tspan fill="#300000">#</tspan><tspan fill="#200000">###</tspan><tspan fill="#201000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#706040">%</tspan></text>
+    <text y="147.2" xml:space="preserve">              <tspan fill="#403000">:@</tspan><tspan fill="#504010">@</tspan><tspan fill="#301000">@##</tspan><tspan fill="#401000">#</tspan><tspan fill="#702000">@</tspan><tspan fill="#903010">%</tspan><tspan fill="#a04010">%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#c05030">%WW</tspan><tspan fill="#b05030">W%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#903000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#706040">.</tspan></text>
+    <text y="153.6" xml:space="preserve">                 <tspan fill="#504010">@</tspan><tspan fill="#301000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#903000">%</tspan><tspan fill="#b05020">%</tspan><tspan fill="#c05030">%%W</tspan><tspan fill="#c05020">WWWW</tspan><tspan fill="#b05020">%</tspan><tspan fill="#a04000">%</tspan><tspan fill="#902000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#503010">@</tspan><tspan fill="#706040">%</tspan></text>
+    <text y="160.0" xml:space="preserve">                 <tspan fill="#404000">@</tspan><tspan fill="#301000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#803000">@</tspan><tspan fill="#a04020">%</tspan><tspan fill="#b05030">%</tspan><tspan fill="#c05030">%WWW</tspan><tspan fill="#c05020">W%</tspan><tspan fill="#b05020">%</tspan><tspan fill="#a03000">%</tspan><tspan fill="#902000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#605030">%</tspan></text>
+    <text y="166.4" xml:space="preserve">            <tspan fill="#202010">~@~</tspan><tspan fill="#404020">~</tspan> <tspan fill="#605030">%</tspan><tspan fill="#301000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#903000">%</tspan><tspan fill="#a04020">%</tspan><tspan fill="#b05020">%</tspan><tspan fill="#c05030">%%WW</tspan><tspan fill="#b05020">%</tspan><tspan fill="#a04010">%</tspan><tspan fill="#903000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#603020">@</tspan><tspan fill="#807060">W</tspan></text>
+    <text y="172.8" xml:space="preserve">            <tspan fill="#505040">~</tspan><tspan fill="#304020">@</tspan><tspan fill="#201000">##</tspan><tspan fill="#503010">@</tspan><tspan fill="#302000">@</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@</tspan><tspan fill="#702000">@@</tspan><tspan fill="#803000">@</tspan><tspan fill="#904000">%</tspan><tspan fill="#a04010">%</tspan><tspan fill="#b05020">%%</tspan><tspan fill="#b04020">%</tspan><tspan fill="#904000">%</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#802000">@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@#</tspan><tspan fill="#301000">#</tspan><tspan fill="#705050">%</tspan></text>
+    <text y="179.2" xml:space="preserve">              <tspan fill="#907060">~</tspan><tspan fill="#806050">~</tspan><tspan fill="#604010">@</tspan><tspan fill="#301000">@</tspan><tspan fill="#201000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#401000">#@</tspan><tspan fill="#702000">@@@</tspan><tspan fill="#802000">@@@@</tspan><tspan fill="#702000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#501000">@@@</tspan><tspan fill="#401000">@@@</tspan><tspan fill="#301000">#</tspan><tspan fill="#301010">#</tspan><tspan fill="#201000">#</tspan><tspan fill="#100000">###</tspan></text>
+    <text y="185.6" xml:space="preserve">                  <tspan fill="#301000">@#</tspan><tspan fill="#401000">#@</tspan><tspan fill="#501000">@@@</tspan><tspan fill="#401000">@@@#</tspan><tspan fill="#301000">###</tspan><tspan fill="#401000">#@@@@@</tspan><tspan fill="#300000">#</tspan><tspan fill="#200000">###</tspan><tspan fill="#100000">#</tspan></text>
+    <text y="192.0" xml:space="preserve">               <tspan fill="#000000">~</tspan><tspan fill="#100000">:</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">@@@</tspan><tspan fill="#501000">@</tspan><tspan fill="#401000">@</tspan><tspan fill="#301000">#</tspan><tspan fill="#201000">##:</tspan><tspan fill="#101000">::</tspan><tspan fill="#100000">:#</tspan><tspan fill="#200000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@@@</tspan><tspan fill="#501000">@@</tspan><tspan fill="#401000">@</tspan><tspan fill="#200000">#</tspan><tspan fill="#100000">#</tspan></text>
+    <text y="198.4" xml:space="preserve">              <tspan fill="#000000">:</tspan><tspan fill="#100000">#</tspan><tspan fill="#201000">#</tspan><tspan fill="#301000">##</tspan><tspan fill="#401000">#@@@</tspan><tspan fill="#301000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#100000">#</tspan>        <tspan fill="#100000">#</tspan><tspan fill="#200000">#</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@@@</tspan><tspan fill="#301000">#</tspan><tspan fill="#100000">#</tspan></text>
+    <text y="204.8" xml:space="preserve">               <tspan fill="#000000">:</tspan><tspan fill="#201000">##</tspan><tspan fill="#301000">#</tspan><tspan fill="#401000">@@@</tspan><tspan fill="#301000">#</tspan><tspan fill="#100000">##</tspan>          <tspan fill="#000000">:</tspan><tspan fill="#101000">:#</tspan><tspan fill="#201000">##</tspan><tspan fill="#100000">#</tspan></text>
+    <text y="211.2" xml:space="preserve">                  <tspan fill="#100000">#####</tspan></text>
   </g>
 
   <!-- Subtle Vertical Divider -->
-  <line x1="246" y1="84" x2="246" y2="266" stroke="#eaeef2" stroke-width="1" />
+  <line x1="242" y1="78" x2="242" y2="292" stroke="#eaeef2" stroke-width="1" />
 
-  <!-- Right Column: Neofetch System Specs -->
+  <!-- Right Column: AI Agent Engineer Neofetch Specs -->
   <g class="mono">
-    <text x="272" y="96"><tspan class="user">lazywolf</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
-    <line x1="272" y1="107" x2="812" y2="107" stroke="#d0d7de" stroke-width="1" />
+    <text x="266" y="94"><tspan class="user">lazywolf</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
+    <line x1="266" y1="106" x2="834" y2="106" stroke="#d0d7de" stroke-width="1" />
 
-    <text x="272" y="128" class="key">handle</text>
-    <text x="342" y="128" class="sep">:</text>
-    <text x="356" y="128" class="hi">@harrychan52</text>
+    <text x="266" y="128" class="key">role</text>
+    <text x="348" y="128" class="sep">:</text>
+    <text x="362" y="128" class="hi">AI Agent Application Engineer</text>
 
-    <text x="272" y="148" class="key">focus</text>
-    <text x="342" y="148" class="sep">:</text>
-    <text x="356" y="148" class="val">AI Agent Systems <tspan class="sep">·</tspan> Orchestration <tspan class="sep">·</tspan> DevTools</text>
+    <text x="266" y="149" class="key">focus</text>
+    <text x="348" y="149" class="sep">:</text>
+    <text x="362" y="149" class="val">Multi-Agent Orchestration <tspan class="sep">·</tspan> Harness <tspan class="sep">·</tspan> Context Eng</text>
 
-    <text x="272" y="168" class="key">stack</text>
-    <text x="342" y="168" class="sep">:</text>
-    <text x="356" y="168" class="val">TypeScript <tspan class="sep">·</tspan> Node.js <tspan class="sep">·</tspan> Electron <tspan class="sep">·</tspan> Shell</text>
+    <text x="266" y="170" class="key">models</text>
+    <text x="348" y="170" class="sep">:</text>
+    <text x="362" y="170" class="val">Claude <tspan class="sep">·</tspan> GPT / Codex <tspan class="sep">·</tspan> Gemini <tspan class="sep">·</tspan> Grok</text>
 
-    <text x="272" y="188" class="key">runtime</text>
-    <text x="342" y="188" class="sep">:</text>
-    <text x="356" y="188" class="val">macOS <tspan class="sep">·</tspan> Linux <tspan class="sep">·</tspan> Windows / WSL <tspan class="sep">·</tspan> Remote SSH</text>
+    <text x="266" y="191" class="key">protocols</text>
+    <text x="348" y="191" class="sep">:</text>
+    <text x="362" y="191" class="val">MCP <tspan class="sep">·</tspan> Agent Skills <tspan class="sep">·</tspan> Hooks <tspan class="sep">·</tspan> Tool Use <tspan class="sep">·</tspan> AI SDK</text>
 
-    <text x="272" y="208" class="key">oss</text>
-    <text x="342" y="208" class="sep">:</text>
-    <text x="356" y="208" class="hi">stablyai/orca <tspan class="dim">(contributor)</tspan></text>
+    <text x="266" y="212" class="key">runtime</text>
+    <text x="348" y="212" class="sep">:</text>
+    <text x="362" y="212" class="val">Agent Fleets <tspan class="sep">·</tspan> CLI Sandboxes <tspan class="sep">·</tspan> Remote SSH / Xvfb</text>
 
-    <text x="272" y="228" class="key">since</text>
-    <text x="342" y="228" class="sep">:</text>
-    <text x="356" y="228" class="val">2019-10  <tspan class="sep">//</tspan>  <tspan class="dim">building in the terminal</tspan></text>
+    <text x="266" y="233" class="key">oss</text>
+    <text x="348" y="233" class="sep">:</text>
+    <text x="362" y="233" class="hi">stablyai/orca <tspan class="dim">(4 merged / co-authored PRs)</tspan></text>
 
-    <text x="272" y="248" class="key">ethos</text>
-    <text x="342" y="248" class="sep">:</text>
-    <text x="356" y="248" class="val">small PRs, deterministic tests, clean runtime</text>
+    <text x="266" y="254" class="key">ethos</text>
+    <text x="348" y="254" class="sep">:</text>
+    <text x="362" y="254" class="val">reliable harnesses, tight context, deterministic evals</text>
   </g>
 
   <!-- ANSI Terminal Palette Swatches -->
-  <g transform="translate(272, 262)">
-    <rect x="0"   y="0" width="24" height="9" rx="2" fill="#24292f" />
-    <rect x="30"  y="0" width="24" height="9" rx="2" fill="#cf222e" />
-    <rect x="60"  y="0" width="24" height="9" rx="2" fill="#1a7f37" />
-    <rect x="90"  y="0" width="24" height="9" rx="2" fill="#9a6700" />
+  <g transform="translate(266, 274)">
+    <rect x="0" y="0" width="24" height="9" rx="2" fill="#24292f" />
+    <rect x="30" y="0" width="24" height="9" rx="2" fill="#cf222e" />
+    <rect x="60" y="0" width="24" height="9" rx="2" fill="#1a7f37" />
+    <rect x="90" y="0" width="24" height="9" rx="2" fill="#9a6700" />
     <rect x="120" y="0" width="24" height="9" rx="2" fill="#0969da" />
     <rect x="150" y="0" width="24" height="9" rx="2" fill="#8250df" />
     <rect x="180" y="0" width="24" height="9" rx="2" fill="#1b7c83" />
@@ -119,7 +140,7 @@
   </g>
 
   <!-- Bottom Prompt & Statusline -->
-  <text x="24" y="296" class="mono prompt">❯</text>
-  <rect x="42" y="284" width="8" height="14" rx="1" class="cursor" />
-  <text x="816" y="296" text-anchor="end" class="mono meta">UTF-8 · LF · main</text>
+  <text x="24" y="318" class="mono prompt">❯</text>
+  <rect x="42" y="306" width="8" height="14" rx="1" class="cursor" />
+  <text x="836" y="318" text-anchor="end" class="mono meta">UTF-8 · LF · main</text>
 </svg>

@@ -8,39 +8,40 @@
 
 ### `$ whoami`
 
-Systems-minded engineer building **AI agent orchestration**, **CLI & developer tooling**, and **cross-platform runtimes**.  
-Focused on small PRs, edge-case resilience across macOS / Linux / Windows (WSL) / Remote SSH, and deterministic tests.
+**AI Agent Application Engineer** building reliable **multi-agent orchestration**, **agent harnesses**, and **developer-facing AI tooling**.  
+Focused on context engineering, agent protocols & tool execution (`MCP` / `Skills` / `Hooks`), and deterministic behavior across local CLI and remote runtimes.
 
 ---
 
 ### `$ gh pr list --repo stablyai/orca --author harrychan52 --state merged`
 
-Selected open-source contributions to [**`stablyai/orca`**](https://github.com/stablyai/orca) — an open-source runtime for running fleets of coding agents (Claude Code, Codex, Grok, Antigravity):
+Selected open-source contributions to [**`stablyai/orca`**](https://github.com/stablyai/orca) — an open-source runtime for orchestrating fleets of coding agents (Claude Code, Codex, Grok, Antigravity):
 
 | PR | Scope | Summary |
 | :--- | :--- | :--- |
 | [`#64406`](https://github.com/stablyai/orca/pull/64406) | `codex` | Link user skills cleanly over `skills/.system` in managed Codex homes with cross-platform symlink/junction guards |
-| [`#64218`](https://github.com/stablyai/orca/pull/64218) | `checkpoint` | Sweep stale checkpoint locks and enforce timeout bounds for reliable recovery |
+| [`#64612`](https://github.com/stablyai/orca/pull/64612) → [`#65045`](https://github.com/stablyai/orca/pull/65045) | `serve` | Prevent second-launch window activation on serve's own headless Linux Xvfb runtime *(co-authored & merged)* |
+| [`#64218`](https://github.com/stablyai/orca/pull/64218) | `checkpoints` | Sweep stale `.git` checkpoint index locks and enforce bounded recovery timeouts |
 | [`#63914`](https://github.com/stablyai/orca/pull/63914) | `orchestration` | Propagate model and reasoning effort settings across retained worker follow-ups |
-
-> Also working on terminal readiness orchestration, headless Xvfb desktop runtimes, and private developer tooling.
 
 ---
 
-### `$ cat ~/.config/stack.toml`
+### `$ cat ~/.config/agent-stack.toml`
 
 ```toml
-[core]
-languages = ["TypeScript", "JavaScript", "Shell"]
-runtime   = ["Node.js", "Electron", "CLI"]
+[agent_architecture]
+orchestration = ["Multi-Agent Fleets", "Subagent & Worker Lifecycle", "Human-in-the-Loop"]
+harness       = ["Context Engineering", "Agent Skills & Hooks", "Checkpoint & Recovery"]
+protocols     = ["MCP (Model Context Protocol)", "Tool / Function Calling", "AI SDK"]
 
-[focus]
-systems   = ["AI Agent Orchestration", "Developer Tooling", "Terminal & IPC Runtimes"]
-platforms = ["macOS", "Linux", "Windows / WSL", "Remote SSH"]
+[models_and_runtimes]
+frontier_llms = ["Claude", "GPT / Codex", "Gemini", "Grok"]
+coding_agents = ["Claude Code", "Codex CLI", "Antigravity CLI", "Orca"]
+execution     = ["CLI Sandboxes", "Headless Xvfb / Remote SSH", "Cross-Platform Runtimes"]
 
-[workflow]
-quality   = ["Deterministic Unit Tests", "Strict Typechecks & Linting"]
-ethos     = "small focused PRs, clean diffs, zero magic"
+[reliability]
+evaluation    = ["Agentic Evals", "Deterministic Harness Tests", "Edge-Case Guardrails"]
+ethos         = "reliable harnesses, tight context, zero magic"
 ```
 
 ---
