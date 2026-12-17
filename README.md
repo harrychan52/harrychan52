@@ -19,8 +19,11 @@ Selected open-source contributions to [**`stablyai/orca`**](https://github.com/s
 
 | PR | Scope | Summary |
 | :--- | :--- | :--- |
-| [`#64406`](https://github.com/stablyai/orca/pull/64406) | `codex` | Link user skills cleanly over `skills/.system` in managed Codex homes with cross-platform symlink/junction guards |
+| [`#69376`](https://github.com/stablyai/orca/pull/69376) | `notifications` | Keep macOS notification click navigation working after the 5-minute TTL expires |
+| [`#65490`](https://github.com/stablyai/orca/pull/65490) | `terminal` | Trigger Enter reliably once Claude Code collapses long pasted prompts into chips |
+| [`#64972`](https://github.com/stablyai/orca/pull/64972) | `plugins` | Keep setting controls anchored in place when the Reset button appears |
 | [`#64612`](https://github.com/stablyai/orca/pull/64612) → [`#65045`](https://github.com/stablyai/orca/pull/65045) | `serve` | Prevent second-launch window activation on serve's own headless Linux Xvfb runtime *(co-authored & merged)* |
+| [`#64406`](https://github.com/stablyai/orca/pull/64406) | `codex` | Link user skills cleanly over `skills/.system` in managed Codex homes with cross-platform symlink/junction guards |
 | [`#64218`](https://github.com/stablyai/orca/pull/64218) | `checkpoints` | Sweep stale `.git` checkpoint index locks and enforce bounded recovery timeouts |
 | [`#63914`](https://github.com/stablyai/orca/pull/63914) | `orchestration` | Propagate model and reasoning effort settings across retained worker follow-ups |
 
